@@ -9,9 +9,19 @@
     <string name="cancel">Отмена</string>
     <string name="retry">Повторить</string>
     <string name="delete">Удалить</string>
+    <string name="share">Поделиться</string>
+    <string name="gallery_save_to_gallery">Сохранить в галерею</string>
+    <string name="edit">Редактировать</string>
+    <string name="editor_rotate">Повернуть</string>
+    <string name="editor_adjust">Настройки</string>
+    <string name="editor_brightness">Яркость</string>
+    <string name="editor_contrast">Контраст</string>
+    <string name="editor_saturation">Насыщенность</string>
     <string name="download">Загрузить</string>
-    <string name="width">Длина</string>
+    <string name="width">Ширина</string>
     <string name="height">Высота</string>
+    <string name="swap_dimensions">Поменять местами</string>
+    <string name="aspect_ratio">Соотношение сторон</string>
     <string name="browse">Просмотр</string>
     <string name="apply">Применить</string>
     <string name="close">Закрыть</string>
@@ -19,10 +29,12 @@
     <string name="success">✅ Успешно</string>
     <string name="failure">❌ Ошибка</string>
 
+    <string name="one">Один</string>
     <string name="two">Два</string>
     <string name="three">Три</string>
     <string name="four">Четыре</string>
     <string name="five">Пять</string>
+    <string name="six">Шесть</string>
 
     <string name="version">Версия %1$s</string>
 
@@ -31,8 +43,8 @@
     <string name="splash_status_launching">Запуск приложения!</string>
 
     <string name="local_no_img2img_support_title">Не доступно</string>
-    <string name="local_no_img2img_support_sub_title">Режим «Изображение в изображении» (img2img) недоступен при использовании локальных ресурсов телефона для создания изображений.</string>
-    <string name="local_no_img2img_support_sub_title_2">Вы можете перейти к генерации на основе сервера в настройках, чтобы использовать этот режим.</string>
+    <string name="local_no_img2img_support_sub_title">Режим «Изображение в изображении» (img2img) не поддерживается бэкендами ONNX и MediaPipe.</string>
+    <string name="local_no_img2img_support_sub_title_2">Вы можете переключиться на QNN, серверную генерацию или другой провайдер в настройках конфигурации.</string>
 
     <string name="dalle_no_img2img_support_sub_title">Режим «Изображение в изображении» (img2img) пока не поддерживается DALL·E.</string>
     <string name="dalle_no_img2img_support_sub_title_2">Вы можете перейти к генерации на основе другого сервера в настройках, чтобы использовать этот режим.</string>
@@ -43,6 +55,7 @@
     <string name="action_select">Выбрать</string>
     <string name="action_connect">Подключиться</string>
     <string name="action_setup">Настроить</string>
+    <string name="action_start">Запустить</string>
     <string name="action_share_prompt">Поделиться запросом</string>
     <string name="action_send_to_txt2img">Использовать в txt2img</string>
     <string name="action_send_to_img2img">Использовать в img2img</string>
@@ -71,7 +84,22 @@
     <string name="hint_offline_generation">Генерация без интернета</string>
     <string name="hint_own_server">Собственный сервер</string>
     <string name="hint_cfg_scale">CFG Шкала: %1$s</string>
+    <string name="hint_distilled_cfg_scale">Distilled CFG Scale: %1$s</string>
+    <string name="hint_model_type">Тип модели</string>
+    <string name="hint_vae_text_encoder">VAE / Text Encoder</string>
     <string name="hint_sampler">Метод выборки</string>
+    <string name="hint_scheduler">Планировщик</string>
+    <string name="hint_adetailer">ADetailer</string>
+    <string name="hint_adetailer_enabled">Включить ADetailer</string>
+    <string name="hint_adetailer_model">Модель детекции</string>
+    <string name="hint_adetailer_confidence">Порог уверенности: %1$s</string>
+    <string name="hint_adetailer_denoising">Шумоподавление: %1$s</string>
+    <string name="hint_hires">Hires. Fix</string>
+    <string name="hint_hires_enabled">Включить Hires. Fix</string>
+    <string name="hint_hires_upscaler">Апскейлер</string>
+    <string name="hint_hires_scale">Масштаб: %1$s</string>
+    <string name="hint_hires_steps">Шаги: %1$s (0 = как в первом проходе)</string>
+    <string name="hint_hires_denoising">Шумоподавление: %1$s</string>
     <string name="hint_style_preset">Стиль</string>
     <string name="hint_clip_guidance_preset">Клиппинг пресет</string>
     <string name="hint_restore_faces">Восстановление лиц</string>
@@ -130,13 +158,28 @@
     <string name="hint_stability_ai_about">О Stability AI</string>
     <string name="hint_stability_ai_engine">Stability AI движок</string>
 
-    <string name="hint_swarm_ui_title">Укажите свйой URL-адрес Swarm UI</string>
+    <string name="hint_fal_ai_title">Подключиться к Fal AI</string>
+    <string name="hint_fal_ai_sub_title">Fal AI — быстрая serverless платформа для запуска FLUX и других моделей.</string>
+    <string name="hint_fal_ai_about">О Fal AI</string>
+    <string name="hint_fal_ai_model">Fal AI модель</string>
+    <string name="hint_fal_ai_endpoint">Fal AI эндпоинт</string>
+
+    <string name="hint_swarm_ui_title">Укажите свой URL-адрес Swarm UI</string>
     <string name="hint_swarm_ui_sub_title">Модульный веб-интерфейс Stable Diffusion, в котором особое внимание уделяется обеспечению легкого доступа к инструментам, высокой производительности и расширяемости.</string>
 
     <string name="hint_local_diffusion_sub_title">Эта конфигурация использует Microsoft ONNX и позволяет запускать генерации Stable Diffusion на вашем телефоне без необходимости подключаться к удаленному серверу/облаку.</string>
     <string name="hint_local_diffusion_warning">ВНИМАНИЕ! Функциональность Local Diffusion в бета-тестировании. Не ожидайте высококачественных изображений в локальном режиме. \n\nЭта реализация может не работать должным образом на мобильных телефонах. Производительность и скорость генерации зависят от ресурсов вашего телефона (ЦП, ОЗУ) и размера сгенерированного изображения (чем меньше размер изображения, тем быстрее генерируется).</string>
 
     <string name="hint_mediapipe_sub_title">Эта конфигурация использует Google AI MediaPipe и позволяет запускать генерации Stable Diffusion на вашем телефоне без необходимости подключаться к удаленному серверу/облаку.</string>
+
+    <string name="hint_qnn_sub_title">Эта конфигурация использует Qualcomm QNN SDK с ускорением NPU (HTP) и MNN backend для быстрой генерации Stable Diffusion на устройстве. Требуется Snapdragon 8 Gen 1 или новее.</string>
+
+    <string name="hint_qnn_hires">Hires. Fix (NPU)</string>
+    <string name="hint_qnn_hires_enabled">Включить Hires. Fix</string>
+    <string name="hint_qnn_hires_target">Целевое разрешение</string>
+    <string name="hint_qnn_hires_steps">Шаги: %1$s (0 = как в первом проходе)</string>
+    <string name="hint_qnn_hires_denoising">Шумоподавление: %1$s</string>
+    <string name="hint_qnn_hires_description">Увеличить и улучшить детали через img2img</string>
 
     <string name="drawer_web_ui">Веб</string>
 
@@ -148,6 +191,9 @@
     <string name="gallery_tab_image">Изображение</string>
     <string name="gallery_tab_original">Оригинал</string>
     <string name="gallery_tab_info">Подробности</string>
+    <string name="gallery_save_success">Изображение сохранено в галерею</string>
+    <string name="gallery_save_all_success">Все изображения сохранены в галерею</string>
+    <string name="gallery_save_selection_success">Выбранные изображения сохранены в галерею</string>
 
     <string name="title_text_to_image">Текст в Картинку</string>
     <string name="title_image_to_image">Картинка в Картинку</string>
@@ -165,7 +211,7 @@
     <string name="title_tag_edit">Редактор тега</string>
     <string name="title_select_download_source">Выберите источник</string>
 
-    <string name="gallery_media_store_banner">%1$s генераций находится в Download/SDAI</string>
+    <string name="gallery_media_store_banner">%1$s генераций находится в Download/PDAI</string>
     <string name="gallery_info_field_date">Создано</string>
     <string name="gallery_info_field_type">Тип</string>
     <string name="gallery_info_field_prompt">Запрос</string>
@@ -183,7 +229,9 @@
     <string name="gallery_menu_unselect_all">Отменить выбор</string>
     <string name="gallery_menu_selected">Выбранно: %1$s</string>
     <string name="gallery_menu_delete_all">Удалить все</string>
+    <string name="gallery_menu_delete_unliked">Удалить неотмеченные</string>
     <string name="gallery_menu_export_all">Экспортировать все</string>
+    <string name="gallery_menu_save_all">Сохранить все на устройство</string>
     <string name="gallery_menu_selection_mode">Режим выбора</string>
 
     <string name="settings_header_server">Параметры AI</string>
@@ -238,6 +286,9 @@
     <string name="interaction_export_title">Экспорт галереи</string>
     <string name="interaction_export_sub_title">Эта функция экспортирует все изображения галереи в архив *.zip. Этот процесс может длиться долго, если у вас много изображений. Желаете продолжить?</string>
     <string name="interaction_export_sub_title_selection">Эта функция экспортирует выбранные изображения галереи в архив *.zip. Желаете продолжить?</string>
+    <string name="interaction_save_to_gallery_title">Сохранить в галерею устройства</string>
+    <string name="interaction_save_to_gallery_sub_title">Это сохранит все изображения в галерею вашего устройства. Процесс может занять некоторое время, если у вас много изображений. Желаете продолжить?</string>
+    <string name="interaction_save_to_gallery_sub_title_selection">Это сохранит выбранные изображения в галерею вашего устройства. Желаете продолжить?</string>
     <string name="interaction_cache_sub_title">Это приведет к сбросу настроек программы и удалению всех созданных изображений. Вы хотите продолжить?</string>
 
     <string name="interaction_warning_title">Предупреждение</string>
@@ -254,6 +305,9 @@
 
     <string name="interaction_delete_local_model_title">Удалить модель</string>
     <string name="interaction_delete_local_model_sub_title">Вы уверены, что хотите удалить модель "%1$s"?</string>
+
+    <string name="interaction_delete_unliked_title">Удалить неотмеченные изображения</string>
+    <string name="interaction_delete_unliked_sub_title">Вы уверены, что хотите безвозвратно удалить все изображения, которые не отмечены как понравившиеся?</string>
 
     <string name="interaction_in_paint_clear_title">Очистить зарисовки</string>
     <string name="interaction_in_paint_clear_sub_title">Вы уверены что хотите очистить зарисовки?</string>
@@ -282,6 +336,7 @@
     <string name="error_localhost_url">Вы не можете использовать localhost (127.0.0.1) URL-адрес для подключения к серверу.</string>
     <string name="error_min_size">Минимальный размер %1$s</string>
     <string name="error_max_size">Максимальный размер %1$s</string>
+    <string name="error_qnn_unsupported_resolution">Неподдерживаемое разрешение для QNN. Используйте выпадающий список для выбора корректного разрешения.</string>
     <string name="error_download_fail">Ошибка при загрузке</string>
     <string name="error_generic">При обработке вашего запроса произошла ошибка. Повторите попытку позже.</string>
 
@@ -300,7 +355,7 @@
 
     <string name="model_local_custom_switch">Загрузка кастом модели</string>
     <string name="model_local_permission_header">Разрешения</string>
-    <string name="model_local_permission_title">Чтобы иметь возможность загружать пользовательскую модель, вам необходимо разрешить приложению SDAI управлять разрешениями на хранилище, поскольку, начиная с Android 11, оно необходимо для доступа к файлам хранилища без области действия.</string>
+    <string name="model_local_permission_title">Чтобы иметь возможность загружать пользовательскую модель, вам необходимо разрешить приложению PDAI управлять разрешениями на хранилище, поскольку, начиная с Android 11, оно необходимо для доступа к файлам хранилища без области действия.</string>
     <string name="model_local_permission_button">Настроить доступ</string>
     <string name="model_local_path_header">Путь к модели</string>
     <string name="model_local_path_title">Путь к папке локальной модели</string>
@@ -308,6 +363,10 @@
 
     <string name="model_local_custom_title">Чтобы использовать локальную пользовательскую модель, поместите ее в локальную папку в памяти телефона.</string>
     <string name="model_local_custom_sub_title">Окончательная структура папок должна быть такой:</string>
+    <string name="model_qnn_custom_sub_title">Требуемая структура папки QNN:</string>
+    <string name="action_scan_models">Сканировать модели</string>
+    <string name="model_scan_empty">Модели не найдены в указанной папке.\n\nУбедитесь, что каждая модель находится в отдельной подпапке с необходимыми файлами.</string>
+    <string name="model_scan_found">Найдено %1$d моделей:</string>
 
     <string name="debug_section_main">Отладка</string>
     <string name="debug_section_qa">QA тест-кейсы</string>
@@ -343,7 +402,7 @@
     <string name="in_paint_area_only_masked">Только маска</string>
 
     <string name="donate_title_thanks">Спасибо этим замечательным людям за поддержку ❤</string>
-    <string name="donate_bs_title">SDAI — это приложение для Android, которое:</string>
+    <string name="donate_bs_title">PDAI — это приложение для Android, которое:</string>
     <string name="donate_bs_sub_title">• Предоставляет Вам возможность создавать изображения с помощью Stable Diffusion;\n• Предоставляет Вам свободу выбора провайдера генерации;\n• Нет рекламы, телеметрии, не шпионит за Вами;\n• ПО с открытым исходным кодом;\n• Вы можете использовать его бесплатно.</string>
     <string name="donate_bs_ending">Если программа стала Вам полезной и Вы хотите выразить благодарность и оказать небольшую поддержку, вот кнопка ниже.</string>
 
@@ -361,7 +420,7 @@
     <string name="on_boarding_page_form_title">Расширенные функции\n[Stable Diffusion].</string>
     <string name="on_boarding_page_local_title">[Офлайн] генерация\nLocal Diffusion.</string>
     <string name="on_boarding_page_ui_title">Настройте приложение,\nсделайте его [своим]!</string>
-    <string name="on_boarding_page_provider_title">[Свобода] выбора\nпровайедра генерации.</string>
+    <string name="on_boarding_page_provider_title">[Свобода] выбора\nпровайдера генерации.</string>
 
     <string name="report_title">Пожаловаться</string>
     <string name="report_submit">Отправить жалобу</string>

@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.shifthackz.aisdv1.feature.work"
+    namespace = "dev.minios.pdaiv1.feature.work"
 }
 
 dependencies {
@@ -15,4 +15,5 @@ dependencies {
     implementation(libs.koin.android)
     implementation(libs.rx.kotlin)
     implementation(libs.androidx.work.runtime)
+    implementation(libs.google.gson)
 }

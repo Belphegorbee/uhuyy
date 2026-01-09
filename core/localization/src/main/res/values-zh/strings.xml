@@ -13,6 +13,14 @@
     <string name="cancel">取消</string>
     <string name="retry">重试</string>
     <string name="delete">删除</string>
+    <string name="share">分享</string>
+    <string name="gallery_save_to_gallery">保存到图库</string>
+    <string name="edit">编辑</string>
+    <string name="editor_rotate">旋转</string>
+    <string name="editor_adjust">调整</string>
+    <string name="editor_brightness">亮度</string>
+    <string name="editor_contrast">对比度</string>
+    <string name="editor_saturation">饱和度</string>
     <string name="download">下载</string>
     <string name="width">宽度</string>
     <string name="height">高度</string>
@@ -23,10 +31,12 @@
     <string name="success">✅ 成功</string>
     <string name="failure">❌ 失败</string>
 
+    <string name="one">一</string>
     <string name="two">二</string>
     <string name="three">三</string>
     <string name="four">四</string>
     <string name="five">五</string>
+    <string name="six">六</string>
 
     <!-- 设置和配置 -->
     <string name="version">版本 %1$s</string>
@@ -38,8 +48,8 @@
 
     <!-- 本地生成模式提示 -->
     <string name="local_no_img2img_support_title">不可用</string>
-    <string name="local_no_img2img_support_sub_title">图像到图像模式不适用于使用本地设备资源生成图像。</string>
-    <string name="local_no_img2img_support_sub_title_2">要使用图像到图像模式，您可以在配置中选择基于服务器生成的方法。</string>
+    <string name="local_no_img2img_support_sub_title">ONNX 和 MediaPipe 后端不支持图像到图像模式。</string>
+    <string name="local_no_img2img_support_sub_title_2">您可以切换到 QNN、基于服务器的生成或其他提供商来使用此模式。</string>
 
     <!-- DALL·E服务提示 -->
     <string name="dalle_no_img2img_support_sub_title">DALL·E 目前不支持图像到图像模式。</string>
@@ -52,6 +62,7 @@
     <string name="action_select">选择</string>
     <string name="action_connect">连接</string>
     <string name="action_setup">设置</string>
+    <string name="action_start">启动</string>
     <string name="action_share_prompt">分享</string>
     <string name="action_send_to_txt2img">在 txt2img 中使用</string>
     <string name="action_send_to_img2img">在 img2img 中使用</string>
@@ -87,7 +98,22 @@
     <string name="hint_offline_generation">离线生成</string>
     <string name="hint_own_server">个人服务器</string>
     <string name="hint_cfg_scale">CFG 缩放: %1$s</string>
+    <string name="hint_distilled_cfg_scale">Distilled CFG Scale: %1$s</string>
+    <string name="hint_model_type">模型类型</string>
+    <string name="hint_vae_text_encoder">VAE / 文本编码器</string>
     <string name="hint_sampler">采样方法</string>
+    <string name="hint_scheduler">调度器</string>
+    <string name="hint_adetailer">ADetailer</string>
+    <string name="hint_adetailer_enabled">启用 ADetailer</string>
+    <string name="hint_adetailer_model">检测模型</string>
+    <string name="hint_adetailer_confidence">置信度: %1$s</string>
+    <string name="hint_adetailer_denoising">去噪强度: %1$s</string>
+    <string name="hint_hires">Hires. Fix</string>
+    <string name="hint_hires_enabled">启用 Hires. Fix</string>
+    <string name="hint_hires_upscaler">放大器</string>
+    <string name="hint_hires_scale">比例: %1$s</string>
+    <string name="hint_hires_steps">步数: %1$s (0 = 相同)</string>
+    <string name="hint_hires_denoising">去噪强度: %1$s</string>
     <string name="hint_style_preset">风格预设</string>
     <string name="hint_clip_guidance_preset">Clip 引导预设</string>
     <string name="hint_restore_faces">恢复面孔</string>
@@ -152,15 +178,30 @@
     <string name="hint_stability_ai_about">关于 Stability AI</string>
     <string name="hint_stability_ai_engine">Stability AI 引擎</string>
 
+    <string name="hint_fal_ai_title">连接到 Fal AI</string>
+    <string name="hint_fal_ai_sub_title">Fal AI 是一个用于运行 FLUX 和其他模型的快速无服务器平台。</string>
+    <string name="hint_fal_ai_about">关于 Fal AI</string>
+    <string name="hint_fal_ai_model">Fal AI 模型</string>
+    <string name="hint_fal_ai_endpoint">Fal AI 端点</string>
+
     <!-- Swarm UI-->
     <string name="hint_swarm_ui_title">提供你的 Swarm UI URL</string>
     <string name="hint_swarm_ui_sub_title">模块化的 Stable Diffusion Web 用户界面，专注于易访问、高性能和可扩展性。</string>
 
     <!-- 本地扩散提示 -->
-    <string name="hint_local_diffusion_sub_title">此配置使用 Microsoft ONNX 运行时，您可以在手机端运行 Stable Diffusion AI 的生成功能，而无需连接至远程服务器/云。</string>
+    <string name="hint_local_diffusion_sub_title">此配置使用 Microsoft ONNX 运行时，您可以在手机端运行 Pocket Diffusion 的生成功能，而无需连接至远程服务器/云。</string>
     <string name="hint_local_diffusion_warning">警告！Local Diffusion 功能处于测试版。可能无法获得高质量图像。\n\n此功能在资源受限设备上可能不及预期。生成性能和速度取决于您的手机资源（CPU、RAM）和生成的图像大小（图像越小，生成越快）。</string>
 
-    <string name="hint_mediapipe_sub_title">此配置使用 Google AI MediaPipe 运行时，您可以在手机端运行 Stable Diffusion AI 的生成功能，而无需连接至远程服务器/云。</string>
+    <string name="hint_mediapipe_sub_title">此配置使用 Google AI MediaPipe 运行时，您可以在手机端运行 Pocket Diffusion 的生成功能，而无需连接至远程服务器/云。</string>
+
+    <string name="hint_qnn_sub_title">此配置使用高通 QNN SDK，通过 NPU 加速（HTP）和 MNN 后端在设备上快速生成 Stable Diffusion 图像。需要骁龙 8 Gen 1 或更新版本。</string>
+
+    <string name="hint_qnn_hires">Hires. Fix (NPU)</string>
+    <string name="hint_qnn_hires_enabled">启用 Hires. Fix</string>
+    <string name="hint_qnn_hires_target">目标分辨率</string>
+    <string name="hint_qnn_hires_steps">步数: %1$s (0 = 相同)</string>
+    <string name="hint_qnn_hires_denoising">降噪强度: %1$s</string>
+    <string name="hint_qnn_hires_description">放大并通过 img2img 优化细节</string>
 
     <!-- 抽屉 -->
     <string name="drawer_web_ui">网络界面</string>
@@ -194,7 +235,7 @@
     <string name="title_select_download_source">选择来源</string>
 
     <!-- 画廊媒体存储横幅 -->
-    <string name="gallery_media_store_banner">您在 Download/SDAI 中保存了%1$s张照片。</string>
+    <string name="gallery_media_store_banner">您在 Download/PDAI 中保存了%1$s张照片。</string>
     <string name="gallery_info_field_date">创建日期</string>
     <string name="gallery_info_field_type">类型</string>
     <string name="gallery_info_field_prompt">提示文本</string>
@@ -212,8 +253,13 @@
     <string name="gallery_menu_unselect_all">取消全部选择</string>
     <string name="gallery_menu_selected">已选图片：%1$s</string>
     <string name="gallery_menu_delete_all">全部删除</string>
+    <string name="gallery_menu_delete_unliked">删除未喜欢的</string>
     <string name="gallery_menu_export_all">全部导出</string>
+    <string name="gallery_menu_save_all">全部保存到设备</string>
     <string name="gallery_menu_selection_mode">选择模式</string>
+    <string name="gallery_save_success">图像已保存到图库</string>
+    <string name="gallery_save_all_success">所有图像已保存到图库</string>
+    <string name="gallery_save_selection_success">选定的图像已保存到图库</string>
 
     <!-- 设置标题 -->
     <string name="settings_header_server">AI 设置</string>
@@ -275,6 +321,9 @@
     <string name="interaction_export_title">图库导出</string>
     <string name="interaction_export_sub_title">这将把所有图库图像导出为 *.zip 压缩包。此过程在图片较多时可能更耗时，您确定继续吗？</string>
     <string name="interaction_export_sub_title_selection">这将选定的图库图像导出为 *.zip 存档。您要继续吗？</string>
+    <string name="interaction_save_to_gallery_title">保存到设备图库</string>
+    <string name="interaction_save_to_gallery_sub_title">这将把所有图像保存到您的设备图库。如果您有许多图像，此过程可能需要一些时间。您要继续吗？</string>
+    <string name="interaction_save_to_gallery_sub_title_selection">这将把选定的图像保存到您的设备图库。您要继续吗？</string>
     <string name="interaction_cache_sub_title">这将重置应用设置并删除所有生成的图像。您想继续吗？</string>
 
     <!-- 警告互动 -->
@@ -294,6 +343,10 @@
     <!-- 删除本地模型提示 -->
     <string name="interaction_delete_local_model_title">删除模型</string>
     <string name="interaction_delete_local_model_sub_title">您确定要删除模型 "%1$s" 吗？</string>
+
+    <!-- 删除未喜欢的图像提示 -->
+    <string name="interaction_delete_unliked_title">删除未喜欢的图像</string>
+    <string name="interaction_delete_unliked_sub_title">您确定要永久删除所有未标记为喜欢的图像吗？</string>
 
     <!-- 清除绘画提示 -->
     <string name="interaction_in_paint_clear_title">清除绘画</string>
@@ -326,6 +379,7 @@
     <string name="error_localhost_url">您不能使用本地主机 (127.0.0.1)URL 来连接到服务器。</string>
     <string name="error_min_size">最小尺寸为 %1$s</string>
     <string name="error_max_size">最大尺寸为 %1$s</string>
+    <string name="error_qnn_unsupported_resolution">QNN 不支持此分辨率。请使用下拉列表选择有效的分辨率。</string>
     <string name="error_download_fail">下载失败</string>
     <string name="error_generic">处理您的请求时发生错误，请稍后再试。</string>
 
@@ -345,7 +399,7 @@
 
     <!-- 本地自定义模型 -->
     <string name="model_local_custom_switch">加载自定义模型</string>
-    <string name="model_local_permission_title">为了能够加载自定义模型，您需要允许 SDAI 应用管理存储权限，因为从 Android 11 开始，它需要访问非范围存储文件。</string>
+    <string name="model_local_permission_title">为了能够加载自定义模型，您需要允许 PDAI 应用管理存储权限，因为从 Android 11 开始，它需要访问非范围存储文件。</string>
     <string name="model_local_permission_button">设置权限</string>
     <string name="model_local_path_header">模型路径</string>
     <string name="model_local_path_title">本地模型文件夹路径</string>
@@ -354,6 +408,10 @@
     <string name="model_local_custom_title">要使用本地自定义模型，请将其放置在手机存储中的本地文件夹。</string>
     <string name="model_local_permission_header">权限</string>
     <string name="model_local_custom_sub_title">最终的文件夹结构应该是：</string>
+    <string name="model_qnn_custom_sub_title">QNN所需的文件夹结构：</string>
+    <string name="action_scan_models">扫描模型</string>
+    <string name="model_scan_empty">在指定的文件夹中未找到模型。\n\n请确保每个模型都在其自己的子文件夹中，并包含所需的文件。</string>
+    <string name="model_scan_found">找到 %1$d 个模型：</string>
 
     <!-- 调试菜单 -->
     <string name="debug_section_main">调试</string>
@@ -394,8 +452,8 @@
     <string name="in_paint_area_only_masked">仅掩码</string>
 
     <string name="donate_title_thanks">感谢这些了不起的人们提供的支持 ❤</string>
-    <string name="donate_bs_title">SDAI 是一款 Android 应用程序，它：</string>
-    <string name="donate_bs_sub_title">• 赋予您使用 Stable Diffusion AI 创建图像的能力；\n• 让您自由选择生成供应商；\n• 无广告、无遥测，无监控；\n• 是一款开源软件；\n• 欢迎您免费使用。</string>
+    <string name="donate_bs_title">PDAI 是一款 Android 应用程序，它：</string>
+    <string name="donate_bs_sub_title">• 赋予您使用 Pocket Diffusion 创建图像的能力；\n• 让您自由选择生成供应商；\n• 无广告、无遥测，无监控；\n• 是一款开源软件；\n• 欢迎您免费使用。</string>
     <string name="donate_bs_ending">如果您觉得这个软件有价值，想要表示感谢并给予一些支持，请点击下方的按钮。</string>
 
     <string name="permission_storage">存储</string>
@@ -412,7 +470,7 @@
     <string name="on_boarding_page_form_title">高级功能\n[稳定扩散]。</string>
     <string name="on_boarding_page_local_title">[离线]生成\n本地扩散。</string>
     <string name="on_boarding_page_ui_title">自定义应用程序，\n让它成为[您的]！</string>
-    <string name="on_boarding_page_provider_title">[自由]选择\n代提供商。</string>
+    <string name="on_boarding_page_provider_title">[自由]选择\n生成提供商。</string>
 
     <string name="report_title">举报图片</string>
     <string name="report_submit">提交举报</string>

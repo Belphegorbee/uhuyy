@@ -9,8 +9,16 @@
     <string name="cancel">Скасувати</string>
     <string name="retry">Повторити</string>
     <string name="delete">Видалити</string>
+    <string name="share">Поділитися</string>
+    <string name="gallery_save_to_gallery">Зберегти в галерею</string>
+    <string name="edit">Редагувати</string>
+    <string name="editor_rotate">Повернути</string>
+    <string name="editor_adjust">Налаштування</string>
+    <string name="editor_brightness">Яскравість</string>
+    <string name="editor_contrast">Контраст</string>
+    <string name="editor_saturation">Насиченість</string>
     <string name="download">Завантажити</string>
-    <string name="width">Довжина</string>
+    <string name="width">Ширина</string>
     <string name="height">Висота</string>
     <string name="browse">Дивитися</string>
     <string name="apply">Застосувати</string>
@@ -19,10 +27,12 @@
     <string name="success">✅ Успіх</string>
     <string name="failure">❌ Помилка</string>
 
+    <string name="one">Один</string>
     <string name="two">Два</string>
     <string name="three">Три</string>
     <string name="four">Чотири</string>
     <string name="five">П\'ять</string>
+    <string name="six">Шість</string>
 
     <string name="version">Версія %1$s</string>
 
@@ -31,8 +41,8 @@
     <string name="splash_status_launching">Запускаємо додаток!</string>
 
     <string name="local_no_img2img_support_title">Не доступно</string>
-    <string name="local_no_img2img_support_sub_title">Режим «Зображення в зображення» (img2img) недоступний, якщо ви використовуєте локальні ресурси телефону для створення зображень.</string>
-    <string name="local_no_img2img_support_sub_title_2">Ви можете перейти до генерації на основі сервера в налаштуваннях, щоб використовувати цей режим.</string>
+    <string name="local_no_img2img_support_sub_title">Режим «Зображення в зображення» (img2img) не підтримується бекендами ONNX та MediaPipe.</string>
+    <string name="local_no_img2img_support_sub_title_2">Ви можете переключитися на QNN, серверну генерацію або інший провайдер у налаштуваннях конфігурації.</string>
 
     <string name="dalle_no_img2img_support_sub_title">Режим «Зображення в зображення» (img2img) поки не підтримується DALL·E.</string>
     <string name="dalle_no_img2img_support_sub_title_2">Ви можете перейти до генерації на основі будь-якого іншого сервера в налаштуваннях, щоб використовувати цей режим.</string>
@@ -43,6 +53,7 @@
     <string name="action_select">Обрати</string>
     <string name="action_connect">Підключитися</string>
     <string name="action_setup">Налаштувати</string>
+    <string name="action_start">Запустити</string>
     <string name="action_share_prompt">Поділитися запитом</string>
     <string name="action_send_to_txt2img">Відправити в txt2img</string>
     <string name="action_send_to_img2img">Відправити в img2img</string>
@@ -71,7 +82,22 @@
     <string name="hint_offline_generation">Генерація без інтернету</string>
     <string name="hint_own_server">Власний сервер</string>
     <string name="hint_cfg_scale">CFG Шкала: %1$s</string>
+    <string name="hint_distilled_cfg_scale">Distilled CFG Scale: %1$s</string>
+    <string name="hint_model_type">Тип моделі</string>
+    <string name="hint_vae_text_encoder">VAE / Text Encoder</string>
     <string name="hint_sampler">Метод вибірки</string>
+    <string name="hint_scheduler">Планувальник</string>
+    <string name="hint_adetailer">ADetailer</string>
+    <string name="hint_adetailer_enabled">Увімкнути ADetailer</string>
+    <string name="hint_adetailer_model">Модель детекції</string>
+    <string name="hint_adetailer_confidence">Поріг впевненості: %1$s</string>
+    <string name="hint_adetailer_denoising">Шумозаглушення: %1$s</string>
+    <string name="hint_hires">Hires. Fix</string>
+    <string name="hint_hires_enabled">Увімкнути Hires. Fix</string>
+    <string name="hint_hires_upscaler">Апскейлер</string>
+    <string name="hint_hires_scale">Масштаб: %1$s</string>
+    <string name="hint_hires_steps">Кроки: %1$s (0 = як у першому проході)</string>
+    <string name="hint_hires_denoising">Шумозаглушення: %1$s</string>
     <string name="hint_style_preset">Стиль</string>
     <string name="hint_clip_guidance_preset">Кліпінг пресет</string>
     <string name="hint_restore_faces">Відновлення обличч</string>
@@ -91,7 +117,7 @@
     <string name="hint_tag">Тег</string>
     <string name="hint_value">Значення</string>
     <string name="hint_mask_blur">Блюр маски: %1$s</string>
-    <string name="hint_only_masked_padding">Відтупи (тільки маска): %1$s px</string>
+    <string name="hint_only_masked_padding">Відступи (тільки маска): %1$s px</string>
     <string name="hint_mask_mode">Режим маски</string>
     <string name="hint_mask_content">Контент маски</string>
     <string name="hint_in_paint_area">Область Inpaint</string>
@@ -116,7 +142,7 @@
     <string name="hint_server_horde_about">Про Horde AI</string>
     <string name="hint_server_horde_get_api_key">Отримати свій API Ключ</string>
 
-    <string name="hint_hugging_face_title">Підключитися доHugging Face</string>
+    <string name="hint_hugging_face_title">Підключитися до Hugging Face</string>
     <string name="hint_hugging_face_sub_title">Hugging Face дозволяє тестувати та оцінювати загальнодоступні моделі машинного навчання або ваші власні приватні моделі.</string>
     <string name="hint_hugging_face_about">Про Hugging Face</string>
     <string name="hint_hugging_face_model">Hugging Face модель</string>
@@ -130,13 +156,28 @@
     <string name="hint_stability_ai_about">Про Stability AI</string>
     <string name="hint_stability_ai_engine">Stability AI двигун</string>
 
-    <string name="hint_swarm_ui_title">Provide your Swarm UI URL</string>
+    <string name="hint_fal_ai_title">Підключитися до Fal AI</string>
+    <string name="hint_fal_ai_sub_title">Fal AI — швидка serverless платформа для запуску FLUX та інших моделей.</string>
+    <string name="hint_fal_ai_about">Про Fal AI</string>
+    <string name="hint_fal_ai_model">Fal AI модель</string>
+    <string name="hint_fal_ai_endpoint">Fal AI ендпоінт</string>
+
+    <string name="hint_swarm_ui_title">Вкажіть URL-адресу Swarm UI</string>
     <string name="hint_swarm_ui_sub_title">Модульний веб-інтерфейс Stable Diffusion з наголосом на полегшення доступу до інструментів, високу продуктивність і розширюваність.</string>
 
     <string name="hint_local_diffusion_sub_title">Ця конфігурація використовує Microsoft ONNX та дозволяє запускати генерації Stable Diffusion на вашому телефоні без необхідності підключатися до віддаленого сервера/хмари.</string>
     <string name="hint_local_diffusion_warning">УВАГА! Функціональність Local Diffusion у бета-тестуванні. Не очікуйте високоякісних зображень у локальному режимі. \n\nЦя реалізація може не працювати належним чином на телефонах із слабкою потужністю. Продуктивність і швидкість генерації залежать від ресурсів вашого телефону (ЦП, ОЗУ) і розміру згенерованого зображення (чим менший розмір зображення, тим швидше генерується).</string>
 
     <string name="hint_mediapipe_sub_title">Ця конфігурація використовує Google AI MediaPipe та дозволяє запускати генерації Stable Diffusion на вашому телефоні без необхідності підключатися до віддаленого сервера/хмари.</string>
+
+    <string name="hint_qnn_sub_title">Ця конфігурація використовує Qualcomm QNN SDK з прискоренням NPU (HTP) та MNN backend для швидкої генерації Stable Diffusion на пристрої. Потрібен Snapdragon 8 Gen 1 або новіший.</string>
+
+    <string name="hint_qnn_hires">Hires. Fix (NPU)</string>
+    <string name="hint_qnn_hires_enabled">Увімкнути Hires. Fix</string>
+    <string name="hint_qnn_hires_target">Цільова роздільна здатність</string>
+    <string name="hint_qnn_hires_steps">Кроки: %1$s (0 = як у першому проході)</string>
+    <string name="hint_qnn_hires_denoising">Шумозаглушення: %1$s</string>
+    <string name="hint_qnn_hires_description">Збільшити та покращити деталі через img2img</string>
 
     <string name="drawer_web_ui">Веб</string>
 
@@ -165,7 +206,7 @@
     <string name="title_tag_edit">Редактор тегу</string>
     <string name="title_select_download_source">Виберіть джерело</string>
 
-    <string name="gallery_media_store_banner">%1$s файли збережено в Download/SDAI</string>
+    <string name="gallery_media_store_banner">%1$s файли збережено в Download/PDAI</string>
     <string name="gallery_info_field_date">Створене</string>
     <string name="gallery_info_field_type">Тип</string>
     <string name="gallery_info_field_prompt">Запит</string>
@@ -183,8 +224,13 @@
     <string name="gallery_menu_unselect_all">Скасувати вибір</string>
     <string name="gallery_menu_selected">Обрано: %1$s</string>
     <string name="gallery_menu_delete_all">Видалити все</string>
+    <string name="gallery_menu_delete_unliked">Видалити невподобані</string>
     <string name="gallery_menu_export_all">Експортувати все</string>
+    <string name="gallery_menu_save_all">Зберегти все на пристрій</string>
     <string name="gallery_menu_selection_mode">Режим вибору</string>
+    <string name="gallery_save_success">Зображення збережено в галерею</string>
+    <string name="gallery_save_all_success">Всі зображення збережено в галерею</string>
+    <string name="gallery_save_selection_success">Обрані зображення збережено в галерею</string>
 
     <string name="settings_header_server">Параметри AI</string>
     <string name="settings_header_app">Налаштування</string>
@@ -229,7 +275,7 @@
     <string name="communicating_random_image_title">Завантажуємо випадкове зображення…</string>
     <string name="communicating_local_title">Генерація Local Diffusion</string>
     <string name="communicating_wait_time">Час очікування: %1$s</string>
-    <string name="communicating_status_queue">Поизиція в черзі: %1$s</string>
+    <string name="communicating_status_queue">Позиція в черзі: %1$s</string>
     <string name="communicating_status_steps">Крок: %1$s/%2$s</string>
 
     <string name="exporting_progress_title">Експортування вашої галереї…</string>
@@ -238,6 +284,9 @@
     <string name="interaction_export_title">Експорт галереї</string>
     <string name="interaction_export_sub_title">Ця функція експортує всі зображення галереї у архів *.zip. Цей процес може тривати довго, якщо у вас багато зображень. Бажаєте продовжити?</string>
     <string name="interaction_export_sub_title_selection">Ця функція експортує обрані зображення галереї у архів *.zip. Бажаєте продовжити?</string>
+    <string name="interaction_save_to_gallery_title">Зберегти до галереї пристрою</string>
+    <string name="interaction_save_to_gallery_sub_title">Це збереже всі зображення до галереї вашого пристрою. Цей процес може зайняти деякий час, якщо у вас багато зображень. Бажаєте продовжити?</string>
+    <string name="interaction_save_to_gallery_sub_title_selection">Це збереже обрані зображення до галереї вашого пристрою. Бажаєте продовжити?</string>
     <string name="interaction_cache_sub_title">Це призведе до скидання налаштувань програми та видалення всіх створених зображень. Ви бажаєте продовжити?</string>
 
     <string name="interaction_warning_title">Попередження</string>
@@ -254,6 +303,9 @@
 
     <string name="interaction_delete_local_model_title">Видалити модель</string>
     <string name="interaction_delete_local_model_sub_title">Ви впевнені, що хочете видалити модель "%1$s"?</string>
+
+    <string name="interaction_delete_unliked_title">Видалити невподобані зображення</string>
+    <string name="interaction_delete_unliked_sub_title">Ви впевнені, що хочете остаточно видалити всі зображення, які не позначено як вподобані?</string>
 
     <string name="interaction_in_paint_clear_title">Очистити креслення</string>
     <string name="interaction_in_paint_clear_sub_title">Ви впевнені що хочете очистити креслення?</string>
@@ -282,6 +334,7 @@
     <string name="error_localhost_url">Ви не можете використовувати localhost (127.0.0.1) URL-адресу для підключення до сервера.</string>
     <string name="error_min_size">Мінімальний розмір %1$s</string>
     <string name="error_max_size">Максимальний розмір %1$s</string>
+    <string name="error_qnn_unsupported_resolution">Непідтримувана роздільна здатність для QNN. Використовуйте випадаючий список для вибору коректної роздільної здатності.</string>
     <string name="error_download_fail">Помилка під час завантаження</string>
     <string name="error_generic">Під час обробки вашого запиту сталася помилка. Повторіть спробу пізніше.</string>
 
@@ -299,12 +352,16 @@
     <string name="notification_fail_sub_title">Натисніть щоб відкрити додаток.</string>
 
     <string name="model_local_custom_switch">Завантажити кастом модель</string>
-    <string name="model_local_permission_title">Щоб мати можливість завантажити спеціальну модель, вам потрібно дозволити додатку SDAI керувати дозволами на зберігання, оскільки, починаючи з Android 11, це потрібно для доступу до файлів зберігання без обмежень.</string>
+    <string name="model_local_permission_title">Щоб мати можливість завантажити спеціальну модель, вам потрібно дозволити додатку PDAI керувати дозволами на зберігання, оскільки, починаючи з Android 11, це потрібно для доступу до файлів зберігання без обмежень.</string>
     <string name="model_local_permission_button">Налаштувати доступ</string>
 
     <string name="model_local_custom_title">Щоб використовувати локальну спеціальну модель, помістіть її в локальну папку в пам’яті телефону.</string>
     <string name="model_local_permission_header">Дозволи</string>
     <string name="model_local_custom_sub_title">Остаточна структура папок має бути такою:</string>
+    <string name="model_qnn_custom_sub_title">Потрібна структура папки QNN:</string>
+    <string name="action_scan_models">Сканувати моделі</string>
+    <string name="model_scan_empty">Моделі не знайдено у вказаній папці.\n\nПереконайтеся, що кожна модель знаходиться у власній підпапці з необхідними файлами.</string>
+    <string name="model_scan_found">Знайдено %1$d моделей:</string>
     <string name="model_local_path_header">Шлях моделі</string>
     <string name="model_local_path_title">Шлях папки локальної моделі</string>
     <string name="model_local_path_button">Виберіть папку</string>
@@ -343,15 +400,15 @@
     <string name="in_paint_area_only_masked">Тільки маска</string>
 
     <string name="donate_title_thanks">Дякую цим чудовим людям за підтримку ❤</string>
-    <string name="donate_bs_title">SDAI – це програма для Android, яка:</string>
-    <string name="donate_bs_sub_title">• Надає Вам можливість створювати зображення за допомогою Stable Diffusion AI;\n• Дає Вам свободу вибору постачальника генерації;\n• Не містить реклами, телеметрії та не шпигує за вами;\n• ПО з відкритим кодом;\n• Ви можете використовувати його безкоштовно.</string>
+    <string name="donate_bs_title">PDAI – це програма для Android, яка:</string>
+    <string name="donate_bs_sub_title">• Надає Вам можливість створювати зображення за допомогою Pocket Diffusion;\n• Дає Вам свободу вибору постачальника генерації;\n• Не містить реклами, телеметрії та не шпигує за вами;\n• ПО з відкритим кодом;\n• Ви можете використовувати його безкоштовно.</string>
     <string name="donate_bs_ending">Якщо програма була Вам корисна, та Ви бажаєте подякувати та трохи підтримати розробника, натисніть кнопку нижче.</string>
 
     <string name="permission_storage">Сховище</string>
     <string name="permission_notifications">Push повідомлення</string>
 
     <string name="premission_rationale_title">Додаток не має дозволів.</string>
-    <string name="premission_rationale_sub_title">Довольте права на %1$s в налаштуваннях.</string>
+    <string name="premission_rationale_sub_title">Дозвольте права на %1$s в налаштуваннях.</string>
 
     <string name="scheduler_main">UI Потік</string>
     <string name="scheduler_io">I/O Потік</string>

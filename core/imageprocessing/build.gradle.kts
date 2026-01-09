@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.shifthackz.aisdv1.core.imageprocessing"
+    namespace = "dev.minios.pdaiv1.core.imageprocessing"
 }
 
 dependencies {
@@ -11,4 +11,5 @@ dependencies {
     implementation(libs.koin.core)
     implementation(libs.koin.android)
     implementation(libs.rx.kotlin)
+    implementation(libs.blurhash)
 }

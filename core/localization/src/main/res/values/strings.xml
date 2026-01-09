@@ -13,9 +13,19 @@
     <string name="cancel">Cancel</string>
     <string name="retry">Retry</string>
     <string name="delete">Delete</string>
+    <string name="share">Share</string>
+    <string name="gallery_save_to_gallery">Save to gallery</string>
+    <string name="edit">Edit</string>
+    <string name="editor_rotate">Rotate</string>
+    <string name="editor_adjust">Adjust</string>
+    <string name="editor_brightness">Brightness</string>
+    <string name="editor_contrast">Contrast</string>
+    <string name="editor_saturation">Saturation</string>
     <string name="download">Download</string>
     <string name="width">Width</string>
     <string name="height">Height</string>
+    <string name="swap_dimensions">Swap dimensions</string>
+    <string name="aspect_ratio">Aspect ratio</string>
     <string name="browse">Browse</string>
     <string name="apply">Apply</string>
     <string name="close">Close</string>
@@ -23,10 +33,12 @@
     <string name="success">✅ Success</string>
     <string name="failure">❌ Failure</string>
 
+    <string name="one">One</string>
     <string name="two">Two</string>
     <string name="three">Three</string>
     <string name="four">Four</string>
     <string name="five">Five</string>
+    <string name="six">Six</string>
 
     <string name="version">Version %1$s</string>
 
@@ -35,8 +47,8 @@
     <string name="splash_status_launching">Launching application!</string>
 
     <string name="local_no_img2img_support_title">Not available</string>
-    <string name="local_no_img2img_support_sub_title">Image to Image mode is not available in case you are using your local phone resources to generate images.</string>
-    <string name="local_no_img2img_support_sub_title_2">You can switch to server based generation in Configuration settings to use Image to Image mode.</string>
+    <string name="local_no_img2img_support_sub_title">Image to Image mode is not supported by ONNX and MediaPipe backends.</string>
+    <string name="local_no_img2img_support_sub_title_2">You can switch to QNN, server based generation, or another provider in Configuration settings to use Image to Image mode.</string>
 
     <string name="dalle_no_img2img_support_sub_title">Image to Image mode is not yet supported by DALL·E.</string>
     <string name="dalle_no_img2img_support_sub_title_2">You can switch to any another server based generation in Configuration settings to use Image to Image mode.</string>
@@ -47,6 +59,7 @@
     <string name="action_select">Select</string>
     <string name="action_connect">Connect</string>
     <string name="action_setup">Setup</string>
+    <string name="action_start">Start</string>
     <string name="action_share_prompt">Share</string>
     <string name="action_send_to_txt2img">Use in txt2img</string>
     <string name="action_send_to_img2img">Use in img2img</string>
@@ -74,10 +87,13 @@
     <string name="srv_type_local_short" translatable="false">ONNX</string>
     <string name="srv_type_media_pipe" translatable="false">Local Diffusion Google AI MediaPipe (Beta)</string>
     <string name="srv_type_media_pipe_short" translatable="false">MediaPipe</string>
+    <string name="srv_type_qnn" translatable="false">Local Diffusion Qualcomm QNN (Beta)</string>
+    <string name="srv_type_qnn_short" translatable="false">QNN</string>
     <string name="srv_type_hugging_face" translatable="false">Hugging Face Inference</string>
     <string name="srv_type_hugging_face_short" translatable="false">HuggingFace</string>
     <string name="srv_type_open_ai" translatable="false">Open AI</string>
     <string name="srv_type_stability_ai" translatable="false">Stability AI</string>
+    <string name="srv_type_fal_ai" translatable="false">Fal AI</string>
     <string name="srv_type_swarm_ui" translatable="false">Swarm UI</string>
 
     <string name="hint_prompt">Prompt</string>
@@ -89,7 +105,29 @@
     <string name="hint_offline_generation">Offline generation</string>
     <string name="hint_own_server">Own Server</string>
     <string name="hint_cfg_scale">CFG Scale: %1$s</string>
+    <string name="hint_distilled_cfg_scale">Distilled CFG Scale: %1$s</string>
+    <string name="hint_model_type">Model type</string>
+    <string name="hint_vae_text_encoder">VAE / Text Encoder</string>
+    <string name="hint_runtime">Runtime</string>
     <string name="hint_sampler">Sampling method</string>
+    <string name="hint_scheduler">Scheduler</string>
+    <string name="hint_adetailer">ADetailer</string>
+    <string name="hint_adetailer_enabled">Enable ADetailer</string>
+    <string name="hint_adetailer_model">Detection model</string>
+    <string name="hint_adetailer_confidence">Confidence: %1$s</string>
+    <string name="hint_adetailer_denoising">Denoising: %1$s</string>
+    <string name="hint_hires">Hires. Fix</string>
+    <string name="hint_hires_enabled">Enable Hires. Fix</string>
+    <string name="hint_hires_upscaler">Upscaler</string>
+    <string name="hint_hires_scale">Scale: %1$s</string>
+    <string name="hint_hires_steps">Steps: %1$s (0 = same)</string>
+    <string name="hint_hires_denoising">Denoising: %1$s</string>
+    <string name="hint_qnn_hires">Hires. Fix (NPU)</string>
+    <string name="hint_qnn_hires_enabled">Enable Hires. Fix</string>
+    <string name="hint_qnn_hires_target">Target resolution</string>
+    <string name="hint_qnn_hires_steps">Steps: %1$s (0 = same)</string>
+    <string name="hint_qnn_hires_denoising">Denoising: %1$s</string>
+    <string name="hint_qnn_hires_description">Upscale and refine with img2img pass</string>
     <string name="hint_style_preset">Style preset</string>
     <string name="hint_clip_guidance_preset">Clip guidance preset</string>
     <string name="hint_restore_faces">Restore faces</string>
@@ -149,15 +187,24 @@
     <string name="hint_stability_ai_about">About Stability AI</string>
     <string name="hint_stability_ai_engine">Stability AI Engine</string>
 
+    <string name="hint_fal_ai_title">Connect to Fal AI</string>
+    <string name="hint_fal_ai_sub_title">Fal AI is a fast serverless inference platform for running FLUX and other models.</string>
+    <string name="hint_fal_ai_about">About Fal AI</string>
+    <string name="hint_fal_ai_model">Fal AI Model</string>
+    <string name="hint_fal_ai_endpoint">Fal AI Endpoint</string>
+
     <string name="hint_swarm_ui_title">Provide your Swarm UI URL</string>
     <string name="hint_swarm_ui_sub_title">A Modular Stable Diffusion Web-User-Interface, with an emphasis on making tools easily accessible, high performance, and extensibility.</string>
 
     <string name="hint_local_diffusion_title" translatable="false">Local Diffusion Microsoft ONNX</string>
-    <string name="hint_local_diffusion_sub_title">This configuration uses Microsoft ONNX runtime and allows to run Stable Diffusion AI generations on your phone, with no need to connect to remote server/cloud.</string>
+    <string name="hint_local_diffusion_sub_title">This configuration uses Microsoft ONNX runtime and allows to run Pocket Diffusion generations on your phone, with no need to connect to remote server/cloud.</string>
     <string name="hint_local_diffusion_warning">Warning! Local Diffusion functionality is in beta-test. Don\'t expect for high quality images using local mode. \n\nThis implementation may not work well on non-powerful phones. Generation performance and speed depends on your phone resources (CPU, RAM) and the size of generated image (the smaller the image size, the faster the generation).</string>
 
     <string name="hint_mediapipe_title" translatable="false">Local Diffusion Google AI MediaPipe</string>
-    <string name="hint_mediapipe_sub_title">This configuration uses Google AI MediaPipe and allows to run Stable Diffusion AI generations on your phone, with no need to connect to remote server/cloud.</string>
+    <string name="hint_mediapipe_sub_title">This configuration uses Google AI MediaPipe and allows to run Pocket Diffusion generations on your phone, with no need to connect to remote server/cloud.</string>
+
+    <string name="hint_qnn_title" translatable="false">Local Diffusion Qualcomm QNN</string>
+    <string name="hint_qnn_sub_title">This configuration uses Qualcomm QNN SDK with NPU acceleration (HTP) and MNN backend for fast on-device Stable Diffusion generation. Requires Snapdragon 8 Gen 1 or newer.</string>
 
     <string name="drawer_web_ui">Web UI</string>
 
@@ -188,9 +235,10 @@
     <string name="title_tag_edit">Edit tag</string>
     <string name="title_select_download_source">Select source</string>
 
-    <string name="gallery_media_store_banner">You have %1$s photos saved in Download/SDAI</string>
+    <string name="gallery_media_store_banner">You have %1$s photos saved in Download/PDAI</string>
     <string name="gallery_info_field_date">Created</string>
     <string name="gallery_info_field_type">Type</string>
+    <string name="gallery_info_field_model">Model</string>
     <string name="gallery_info_field_prompt">Prompt</string>
     <string name="gallery_info_field_negative_prompt">Negative prompt</string>
     <string name="gallery_info_field_size">Size</string>
@@ -206,8 +254,13 @@
     <string name="gallery_menu_unselect_all">Unselect all</string>
     <string name="gallery_menu_selected">Selected images: %1$s</string>
     <string name="gallery_menu_delete_all">Delete all</string>
+    <string name="gallery_menu_delete_unliked">Delete unliked</string>
     <string name="gallery_menu_export_all">Export all</string>
+    <string name="gallery_menu_save_all">Save all to device</string>
     <string name="gallery_menu_selection_mode">Selection mode</string>
+    <string name="gallery_save_success">Image saved to gallery</string>
+    <string name="gallery_save_all_success">All images saved to gallery</string>
+    <string name="gallery_save_selection_success">Selected images saved to gallery</string>
 
     <string name="settings_header_server">AI settings</string>
     <string name="settings_header_app">App settings</string>
@@ -261,10 +314,16 @@
     <string name="interaction_export_title">Gallery Export</string>
     <string name="interaction_export_sub_title">This will export all the gallery images as *.zip archive. This process may be long if you have many images, would you like to proceed?</string>
     <string name="interaction_export_sub_title_selection">This will export selected gallery images as *.zip archive. Would you like to proceed?</string>
+    <string name="interaction_save_to_gallery_title">Save to Device Gallery</string>
+    <string name="interaction_save_to_gallery_sub_title">This will save all images to your device gallery. This process may take some time if you have many images. Would you like to proceed?</string>
+    <string name="interaction_save_to_gallery_sub_title_selection">This will save selected images to your device gallery. Would you like to proceed?</string>
     <string name="interaction_cache_sub_title">This will reset app settings and delete all the generated images. Do you want to proceed?</string>
 
     <string name="interaction_warning_title">Warning</string>
     <string name="interaction_warning_localhost_sub_title">You are trying to connect to localhost (127.0.0.1) server.\n\nIt may not work unless you have ssh tunneling or another port forwarding mechanism set up on your Android device.</string>
+
+    <string name="warning_gpu_runtime_title">GPU Runtime Warning</string>
+    <string name="warning_gpu_runtime_message">GPU runtime warning: The first run at each resolution will be slow as it generates cache files. Subsequent runs will be much faster.</string>
 
     <string name="interaction_delete_generation_title">Delete image</string>
     <string name="interaction_delete_generation_sub_title">Are you sure you want to permanently delete this image?</string>
@@ -277,6 +336,9 @@
 
     <string name="interaction_delete_local_model_title">Delete model</string>
     <string name="interaction_delete_local_model_sub_title">Are you sure you want to delete model "%1$s"?</string>
+
+    <string name="interaction_delete_unliked_title">Delete unliked images</string>
+    <string name="interaction_delete_unliked_sub_title">Are you sure you want to permanently delete all images that are not liked?</string>
 
     <string name="interaction_in_paint_clear_title">Clear drawings</string>
     <string name="interaction_in_paint_clear_sub_title">Are you sure you want to clear drawings?</string>
@@ -305,6 +367,7 @@
     <string name="error_localhost_url">You can not use localhost (127.0.0.1) URL to connect to server.</string>
     <string name="error_min_size">Minimum size is %1$s</string>
     <string name="error_max_size">Maximum size is %1$s</string>
+    <string name="error_qnn_unsupported_resolution">Unsupported resolution for QNN. Use dropdown to select valid resolution.</string>
     <string name="error_download_fail">Download failed</string>
     <string name="error_generic">Something wrong happened while processing your request, please try again later.</string>
 
@@ -325,7 +388,7 @@
 
     <string name="model_local_custom_switch">Load custom model</string>
     <string name="model_local_permission_header">Permissions</string>
-    <string name="model_local_permission_title">To be able to load custom model, you need to allow SDAI app manage storage permissions, because starting from Android 11 it is needed to access non-scoped storage files.</string>
+    <string name="model_local_permission_title">To be able to load custom model, you need to allow PDAI app manage storage permissions, because starting from Android 11 it is needed to access non-scoped storage files.</string>
     <string name="model_local_permission_button">Setup permission</string>
     <string name="model_local_path_header">Model path</string>
     <string name="model_local_path_title">Local model folder path</string>
@@ -333,6 +396,10 @@
 
     <string name="model_local_custom_title">To use local custom model, place it to local folder in your phone storage.</string>
     <string name="model_local_custom_sub_title">The final folder structure should be:</string>
+    <string name="model_qnn_custom_sub_title">Required QNN folder structure:</string>
+    <string name="action_scan_models">Scan for models</string>
+    <string name="model_scan_empty">No models found in the specified folder.\n\nMake sure each model is in its own subfolder with required files.</string>
+    <string name="model_scan_found">Found %1$d model(s):</string>
 
     <string name="debug_section_main">Debugging</string>
     <string name="debug_section_ld" translatable="false">Local Diffusion</string>
@@ -370,8 +437,8 @@
     <string name="in_paint_area_only_masked">Only masked</string>
 
     <string name="donate_title_thanks">Thanks to this amazing people for the support ❤</string>
-    <string name="donate_bs_title">SDAI is an Android application that:</string>
-    <string name="donate_bs_sub_title">• Brings you power of creating images with Stable Diffusion AI;\n• Gives you freedom to choose your generation provider;\n• Has no ADs, telemetry and does not spy on you;\n• Is an open source software;\n• You are welcome to use it for free.</string>
+    <string name="donate_bs_title">PDAI is an Android application that:</string>
+    <string name="donate_bs_sub_title">• Brings you power of creating images with Pocket Diffusion;\n• Gives you freedom to choose your generation provider;\n• Has no ADs, telemetry and does not spy on you;\n• Is an open source software;\n• You are welcome to use it for free.</string>
     <string name="donate_bs_ending">In case you find this software valuable, and you\'d like to say thanks and show a little support, here is the button below.</string>
 
     <string name="permission_storage">Storage</string>

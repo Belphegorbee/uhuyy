@@ -1,16 +1,10 @@
-![Header](docs/assets/github-header-image.png)
+![Header](docs/assets/tlogo_256.png)
 
-# Stable-Diffusion-Android (SDAI)
+# Pocket Diffusion Android (PDAI)
 
-![Google Play](https://img.shields.io/endpoint?color=blue&logo=google-play&logoColor=white&url=https%3A%2F%2Fplay.cuzi.workers.dev%2Fplay%3Fi%3Dcom.shifthackz.aisdv1.app%26l%3DGoogle%2520Play%26m%3D%24version)
-![F-Droid](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ff-droid.org%2Fapi%2Fv1%2Fpackages%2Fcom.shifthackz.aisdv1.app.foss&query=%24.packages%5B0%5D.versionName&label=F-Droid&link=https%3A%2F%2Ff-droid.org%2Fpackages%2Fcom.shifthackz.aisdv1.app.foss%2F)
+[![GitHub](https://img.shields.io/github/v/release/crim50n/Pocket-Diffusion-Android?label=GitHub)](https://github.com/crim50n/Pocket-Diffusion-Android/releases)
 
-
-[![Google Play](docs/assets/google_play.png)](https://play.google.com/store/apps/details?id=com.shifthackz.aisdv1.app)
-[![F-Droid](docs/assets/fdroid.png)](https://f-droid.org/packages/com.shifthackz.aisdv1.app.foss)
-[![4pda](docs/assets/4pda.png)](https://4pda.to/forum/index.php?showtopic=1082639)
-
-Stable Diffusion AI (SDAI) is an easy-to-use app that:
+Pocket Diffusion (PDAI) is an easy-to-use app that:
 
 - Brings you the power of digital art creativity with Stable Diffusion AI
 - Gives you freedom to choose your AI generation provider
@@ -29,7 +23,11 @@ Stable Diffusion AI (SDAI) is an easy-to-use app that:
 - Can use server environment powered by [Hugging Face Inference API](https://huggingface.co/docs/api-inference/quicktour).
 - Can use server environment powered by [OpenAI](https://platform.openai.com/docs/api-reference/images) (DALL-E-2, DALL-E-3).
 - Can use server environment powered by [Stability AI](https://platform.stability.ai/).
+- Can use server environment powered by [Fal.AI](https://fal.ai/).
 - Can use local environment powered by LocalDiffusion (Beta)
+  - Microsoft ONNX Runtime (txt2img)
+  - Google AI MediaPipe (txt2img)
+  - Qualcomm QNN with NPU acceleration (txt2img, img2img)
 - Supports original Txt2Img, Img2Img modes
   - **Positive** and **negative** prompt support
   - Support dynamic **size** in range from 64 to 2048 px (for width and height)
@@ -52,9 +50,14 @@ Stable Diffusion AI (SDAI) is an easy-to-use app that:
   - Textual inversion picker (for A1111)
   - Hypernetworks picker (for A1111)
   - SD Model picker (for A1111)
+  - Forge Modules support (for A1111/Forge)
+  - ADetailer (After Detailer) support for enhanced face/hand/body fixing (for A1111/Forge)
+  - Hires.Fix support for high-resolution upscaling (for A1111/Forge)
 - In-app Gallery, stored locally, contains all AI generated images
-  - Displays generated images grid
-  - Image detail view: Zoom, Pinch, Generation Info. 
+  - Displays generated images grid with pagination
+  - Image detail view: Advanced zoom/pan controls, Pinch-to-zoom, Generation Info
+  - Navigation between images with swipe gestures
+  - InPaint editor with zoom/pan support for precise mask drawing
   - Export all gallery to **.zip** file
   - Export single photo to **.zip** file
 - Settings
@@ -62,7 +65,8 @@ Stable Diffusion AI (SDAI) is an easy-to-use app that:
   - Active SD Model selection
   - Server availability monitoring (http-ping method)
   - Enable/Disable auto-saving of generated images
-  - Enable/Disable saving generated images to `Download/SDAI` android MediaStore folder
+  - Enable/Disable saving generated images to `Download/PDAI` android MediaStore folder
+  - Optimized file-based media storage (faster loading and reduced memory usage)
   - Clear gallery / app cache
 
 ## Setup instruction
@@ -71,7 +75,7 @@ Stable Diffusion AI (SDAI) is an easy-to-use app that:
 
 This requires you to have the AUTOMATIC1111 WebUI that is running in server mode.
 
-You can have it running either on your own hardware with modern GPU from Nvidia or AMD, or running it using Google Colab. 
+You can have it running either on your own hardware with modern GPU from Nvidia or AMD, or running it using Google Colab.
 
 1. Follow the setup instructions on [Stable-Diffusion-WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) repository.
 2. Add the arguments `--api --listen` to the command line arguments of WebUI launch script.
@@ -90,7 +94,7 @@ Please refer to the [SwarmUI documentation](https://github.com/mcmonkeyprojects/
 
 ### Option 3: Use AI Horde
 
-[AI Horde](https://stablehorde.net/) is a crowdsourced distributed cluster of Image generation workers and text generation workers. 
+[AI Horde](https://stablehorde.net/) is a crowdsourced distributed cluster of Image generation workers and text generation workers.
 
 AI Horde requires to use API KEY, this mobile app allows to use either default API KEY (which is "0000000000"), or type your own. You can sign up and get your own AI Horde API KEY [here](https://stablehorde.net/register).
 
@@ -102,7 +106,7 @@ Hugging Face Inference requires to use API KEY, which can be created in [Hugging
 
 ### Option 5: OpenAI
 
-OpenAI provides a service for text to image generation using [DALLE-2](https://openai.com/dall-e-2) or [DALLE-3](https://openai.com/dall-e-3) models. This service is paid. 
+OpenAI provides a service for text to image generation using [DALLE-2](https://openai.com/dall-e-2) or [DALLE-3](https://openai.com/dall-e-3) models. This service is paid.
 
 OpenAI requires to use API KEY, which can be created in [OpenAI API Key settings](https://platform.openai.com/api-keys).
 
@@ -112,19 +116,55 @@ OpenAI requires to use API KEY, which can be created in [OpenAI API Key settings
 
 StabilityAI requires to use API KEY, which can be created in [API Keys page](https://platform.stability.ai/account/keys).
 
-### Option 7: Local Diffusion Microsoft ONNX Runtime (Beta)
+### Option 7: Fal.AI
+
+[Fal.AI](https://fal.ai/) is a modern AI generation service with support for latest FLUX models family.
+
+**Built-in models:**
+- FLUX.1-dev (high quality, slower)
+- FLUX.1-schnell (fast generation)
+- FLUX-LoRA (custom LoRA support)
+- FLUX-2 (latest generation)
+- FLUX-Kontext (context-aware generation)
+
+**Features:**
+- Import OpenAPI.json from fal.ai to add new models
+- Dynamic form generation based on model parameters
+- Support for custom endpoints
+
+Fal.AI requires to use API KEY, which can be created in [Fal.AI dashboard](https://fal.ai/dashboard/keys).
+
+### Option 8: Local Diffusion Microsoft ONNX Runtime (Beta)
 
 Only **txt2img** mode is supported.
 
-Allows to use phone resources to generate images.
+Allows to use phone resources to generate images using Microsoft ONNX Runtime.
 
-### Option 8: Local Diffusion Google AI MediaPipe (Beta)
+### Option 9: Local Diffusion Google AI MediaPipe (Beta)
 
 Available only in **playstore** and **full** flavors.
 
 Only **txt2img** mode is supported.
 
-Allows to use phone resources to generate images.
+Allows to use phone resources to generate images using Google MediaPipe framework.
+
+### Option 10: Local Diffusion Qualcomm QNN (Beta)
+
+Available only in **playstore** and **full** flavors.
+
+Supports both **txt2img** and **img2img** modes.
+
+Uses Qualcomm QNN SDK with NPU acceleration (HTP) and MNN backend for fast on-device Stable Diffusion generation.
+
+**Requirements:**
+- Snapdragon 8 Gen 1 or newer chipset
+- Supports both NPU-accelerated models (8Gen1, 8Gen2/3/4) and CPU/MNN models
+
+**Features:**
+- Hardware NPU acceleration for faster generation
+- Multiple pre-built models available for download
+- Support for custom models (scan local folders)
+- Lower power consumption compared to CPU-only backends
 
 ## Supported languages
 
@@ -144,14 +184,10 @@ Any contributions to the translations are welcome.
 
 ## Difference between build flavors (Google Play, F-Droid, GitHub releases)
 
-There are some reasons that some of the SDAI app features can not be distributed through different sources (Google Play, F-Droid) because of rules and compliance policies.
+There are some reasons that some of the PDAI app features can not be distributed through different sources (Google Play, F-Droid) because of rules and compliance policies.
 
-The difference between SDAI app flavors are described at the project wiki page [Build flavor difference](https://github.com/ShiftHackZ/Stable-Diffusion-Android/wiki/Build-flavor-difference).
+The difference between PDAI app flavors are described at the project wiki page [Build flavor difference](https://github.com/crim50n/Pocket-Diffusion-Android/wiki/Build-flavor-difference).
 
-## Donate
+## Credits
 
-This software is open source, provided with no warranty, and you are welcome to use it for free. 
-
-In case you find this software valuable, and you'd like to say thanks and show a little support, here is the button:
-
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/shifthackz)
+This project is a fork of [Stable Diffusion Android](https://github.com/ShiftHackZ/Stable-Diffusion-Android) by [ShiftHackZ](https://github.com/ShiftHackZ), licensed under GNU AGPL v3.0.

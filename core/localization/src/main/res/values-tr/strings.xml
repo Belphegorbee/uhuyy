@@ -7,22 +7,32 @@
     <string name="yes">Evet</string>
     <string name="no">Hayır</string>
     <string name="cancel">İptal</string>
-    <string name="retry">yeniden dene</string>
+    <string name="retry">Yeniden dene</string>
     <string name="delete">Silmek</string>
+    <string name="share">Paylaş</string>
+    <string name="gallery_save_to_gallery">Galeriye kaydet</string>
+    <string name="edit">Düzenle</string>
+    <string name="editor_rotate">Döndür</string>
+    <string name="editor_adjust">Ayarla</string>
+    <string name="editor_brightness">Parlaklık</string>
+    <string name="editor_contrast">Kontrast</string>
+    <string name="editor_saturation">Doygunluk</string>
     <string name="download">İndirmek</string>
     <string name="width">Genişlik</string>
     <string name="height">Yükseklik</string>
     <string name="browse">Araştır</string>
     <string name="apply">Uygula</string>
-    <string name="close">Kapalı</string>
+    <string name="close">Kapat</string>
     <string name="next">Sonraki</string>
     <string name="success">✅ Başarılı</string>
     <string name="failure">❌ Başarısızlık</string>
 
+    <string name="one">Bir</string>
     <string name="two">İki</string>
     <string name="three">Üç</string>
     <string name="four">Dört</string>
     <string name="five">Beş</string>
+    <string name="six">Altı</string>
 
     <string name="version">Versiyon %1$s</string>
 
@@ -31,8 +41,8 @@
     <string name="splash_status_launching">Uygulama Başlatılıyor!</string>
 
     <string name="local_no_img2img_support_title">Müsait değil</string>
-    <string name="local_no_img2img_support_sub_title">Görüntü oluşturmak için yerel telefon kaynaklarınızı kullanıyorsanız, Görüntüden Görüntüye modu kullanılamaz.</string>
-    <string name="local_no_img2img_support_sub_title_2">Image to Image modunu kullanmak için Yapılandırma ayarlarında sunucu tabanlı oluşturmaya geçebilirsiniz.</string>
+    <string name="local_no_img2img_support_sub_title">Görüntüden Görüntüye modu ONNX ve MediaPipe arka uçları tarafından desteklenmiyor.</string>
+    <string name="local_no_img2img_support_sub_title_2">QNN, sunucu tabanlı oluşturma veya başka bir sağlayıcıya geçiş yaparak bu modu kullanabilirsiniz.</string>
 
     <string name="dalle_no_img2img_support_sub_title">Görüntüden Görüntüye modu henüz DALL·E tarafından desteklenmiyor.</string>
     <string name="dalle_no_img2img_support_sub_title_2">Görüntüden Görüntüye modunu kullanmak için Yapılandırma ayarlarında herhangi bir başka sunucu tabanlı nesle geçebilirsiniz.</string>
@@ -43,6 +53,7 @@
     <string name="action_select">Seç</string>
     <string name="action_connect">Bağlan</string>
     <string name="action_setup">Kurmak</string>
+    <string name="action_start">Başlat</string>
     <string name="action_share_prompt">İstemi paylaş</string>
     <string name="action_send_to_txt2img">txt2img\'de kullanın</string>
     <string name="action_send_to_img2img">img2img\'de kullanın</string>
@@ -68,10 +79,25 @@
     <string name="hint_batch">Grup: %1$s</string>
     <string name="hint_batch_tag">Toplu üretim</string>
     <string name="hint_multiple_models">Çoklu Modeller</string>
-    <string name="hint_offline_generation">Çevrimdışı nesil</string>
+    <string name="hint_offline_generation">Çevrimdışı oluşturma</string>
     <string name="hint_own_server">Kendi Sunucumuz</string>
     <string name="hint_cfg_scale">CFG Scale: %1$s</string>
+    <string name="hint_distilled_cfg_scale">Distilled CFG Scale: %1$s</string>
+    <string name="hint_model_type">Model türü</string>
+    <string name="hint_vae_text_encoder">VAE / Text Encoder</string>
     <string name="hint_sampler">Örneklerme Yöntemi</string>
+    <string name="hint_scheduler">Zamanlayıcı</string>
+    <string name="hint_adetailer">ADetailer</string>
+    <string name="hint_adetailer_enabled">ADetailer\'ı Etkinleştir</string>
+    <string name="hint_adetailer_model">Algılama modeli</string>
+    <string name="hint_adetailer_confidence">Güven eşiği: %1$s</string>
+    <string name="hint_adetailer_denoising">Gürültü giderme: %1$s</string>
+    <string name="hint_hires">Hires. Fix</string>
+    <string name="hint_hires_enabled">Hires. Fix\'i Etkinleştir</string>
+    <string name="hint_hires_upscaler">Yükseltici</string>
+    <string name="hint_hires_scale">Ölçek: %1$s</string>
+    <string name="hint_hires_steps">Adımlar: %1$s (0 = aynı)</string>
+    <string name="hint_hires_denoising">Gürültü giderme: %1$s</string>
     <string name="hint_style_preset">Stil ön ayarı</string>
     <string name="hint_clip_guidance_preset">Klip yönlendirme ön ayarı</string>
     <string name="hint_restore_faces">Yüzleri Düzelt</string>
@@ -130,13 +156,28 @@
     <string name="hint_stability_ai_about">Hakkında Stability AI</string>
     <string name="hint_stability_ai_engine">Stability AI motoru</string>
 
+    <string name="hint_fal_ai_title">Fal AI\'ya bağlanın</string>
+    <string name="hint_fal_ai_sub_title">Fal AI, FLUX ve diğer modelleri çalıştırmak için hızlı bir serverless platformdur.</string>
+    <string name="hint_fal_ai_about">Hakkında Fal AI</string>
+    <string name="hint_fal_ai_model">Fal AI modeli</string>
+    <string name="hint_fal_ai_endpoint">Fal AI endpoint</string>
+
     <string name="hint_swarm_ui_title">Swarm UI URL\'nizi sağlayın</string>
     <string name="hint_swarm_ui_sub_title">Araçlara kolay erişim, yüksek performans ve genişletilebilirlik üzerine odaklanan Modüler, Kararlı Yaygın Web Kullanıcı Arayüzü.</string>
 
-    <string name="hint_local_diffusion_sub_title">Bu yapılandırma Microsoft ONNX çalışma zamanını kullanır ve uzak bir sunucuya/buluta bağlanmaya gerek kalmadan telefonunuzda Stable Diffusion AI nesillerini çalıştırmanıza olanak tanır.</string>
+    <string name="hint_local_diffusion_sub_title">Bu yapılandırma Microsoft ONNX çalışma zamanını kullanır ve uzak bir sunucuya/buluta bağlanmaya gerek kalmadan telefonunuzda Pocket Diffusion nesillerini çalıştırmanıza olanak tanır.</string>
     <string name="hint_local_diffusion_warning">Uyarı! Yerel Yayılma işlevi beta testindedir. Yerel modu kullanarak yüksek kaliteli görüntüler beklemeyin. \n\nBu uygulama, güçlü olmayan telefonlarda iyi çalışmayabilir. Oluşturma performansı ve hızı, telefonunuzun kaynaklarına (CPU, RAM) ve oluşturulan görüntünün boyutuna bağlıdır (görüntü boyutu ne kadar küçükse, oluşturma o kadar hızlı olur).</string>
 
-    <string name="hint_mediapipe_sub_title">Bu yapılandırma Google AI MediaPipe çalışma zamanını kullanır ve uzak bir sunucuya/buluta bağlanmaya gerek kalmadan telefonunuzda Stable Diffusion AI nesillerini çalıştırmanıza olanak tanır.</string>
+    <string name="hint_mediapipe_sub_title">Bu yapılandırma Google AI MediaPipe çalışma zamanını kullanır ve uzak bir sunucuya/buluta bağlanmaya gerek kalmadan telefonunuzda Pocket Diffusion nesillerini çalıştırmanıza olanak tanır.</string>
+
+    <string name="hint_qnn_sub_title">Bu yapılandırma, cihaz üzerinde hızlı Stable Diffusion üretimi için NPU hızlandırması (HTP) ve MNN arka ucu ile Qualcomm QNN SDK kullanır. Snapdragon 8 Gen 1 veya daha yenisi gerektirir.</string>
+
+    <string name="hint_qnn_hires">Hires. Fix (NPU)</string>
+    <string name="hint_qnn_hires_enabled">Hires. Fix\'i etkinleştir</string>
+    <string name="hint_qnn_hires_target">Hedef çözünürlük</string>
+    <string name="hint_qnn_hires_steps">Adımlar: %1$s (0 = aynı)</string>
+    <string name="hint_qnn_hires_denoising">Gürültü Azaltma: %1$s</string>
+    <string name="hint_qnn_hires_description">Büyüt ve img2img ile iyileştir</string>
 
     <string name="drawer_web_ui">Web arayüzü</string>
 
@@ -165,7 +206,7 @@
     <string name="title_tag_edit">Etiketi düzenle</string>
     <string name="title_select_download_source">Kaynağı seçin</string>
 
-    <string name="gallery_media_store_banner">Kayıtlı %1$s fotoğrafınız var Download/SDAI</string>
+    <string name="gallery_media_store_banner">Kayıtlı %1$s fotoğrafınız var Download/PDAI</string>
     <string name="gallery_info_field_date">Oluşturulma</string>
     <string name="gallery_info_field_type">Tür</string>
     <string name="gallery_info_field_prompt">İstem</string>
@@ -183,8 +224,13 @@
     <string name="gallery_menu_unselect_all">Tümünü seç</string>
     <string name="gallery_menu_selected">Seçili resimler: %1$s</string>
     <string name="gallery_menu_delete_all">Tümünü sil</string>
+    <string name="gallery_menu_delete_unliked">Beğenilmeyenleri sil</string>
     <string name="gallery_menu_export_all">Tümünü dışa aktar</string>
+    <string name="gallery_menu_save_all">Tümünü cihaza kaydet</string>
     <string name="gallery_menu_selection_mode">Seçim modu</string>
+    <string name="gallery_save_success">Resim galeriye kaydedildi</string>
+    <string name="gallery_save_all_success">Tüm resimler galeriye kaydedildi</string>
+    <string name="gallery_save_selection_success">Seçili resimler galeriye kaydedildi</string>
 
     <string name="settings_header_server">AI ayarları</string>
     <string name="settings_header_app">Uygulama ayarları</string>
@@ -238,6 +284,9 @@
     <string name="interaction_export_title">Galeriyi Dışa Aktar</string>
     <string name="interaction_export_sub_title">Bu işlem bütün galerideki resimleri tek bir .zip arşivi dosyası olarak dışa aktaracaktır. Galerinizin boyutuna göre bu işlem uzun bir zaman alabailir. Devam etmek istiyor musunuz?</string>
     <string name="interaction_export_sub_title_selection">Bu, seçili galeri resimlerini *.zip arşivi olarak dışa aktaracaktır. Devam etmek istiyor musunuz?</string>
+    <string name="interaction_save_to_gallery_title">Cihaz Galerisine Kaydet</string>
+    <string name="interaction_save_to_gallery_sub_title">Bu, tüm resimleri cihazınızın galerisine kaydedecektir. Çok sayıda resminiz varsa bu işlem biraz zaman alabilir. Devam etmek istiyor musunuz?</string>
+    <string name="interaction_save_to_gallery_sub_title_selection">Bu, seçili resimleri cihazınızın galerisine kaydedecektir. Devam etmek istiyor musunuz?</string>
     <string name="interaction_cache_sub_title">Bu işlem bütün uygulama ayarlarını ve oluşturulan resimleri silecektir. Devam etmek istiyor musunuz?</string>
 
     <string name="interaction_warning_title">Uyarı</string>
@@ -254,6 +303,9 @@
 
     <string name="interaction_delete_local_model_title">Modeli sil</string>
     <string name="interaction_delete_local_model_sub_title">Modeli silmek istediğinizden emin misiniz "%1$s"?</string>
+
+    <string name="interaction_delete_unliked_title">Beğenilmeyen resimleri sil</string>
+    <string name="interaction_delete_unliked_sub_title">Beğenilmemiş olarak işaretlenen tüm resimleri kalıcı olarak silmek istediğinizden emin misiniz?</string>
 
     <string name="interaction_in_paint_clear_title">Çizimleri temizle</string>
     <string name="interaction_in_paint_clear_sub_title">Çizimleri temizlemek istediğinizden emin misiniz?</string>
@@ -282,6 +334,7 @@
     <string name="error_localhost_url">Sunucuya bağlanmak için localhost (127.0.0.1) URL adresi kullanamazsınız.</string>
     <string name="error_min_size">Asgari boyut %1$s</string>
     <string name="error_max_size">Azami boyut %1$s</string>
+    <string name="error_qnn_unsupported_resolution">QNN için desteklenmeyen çözünürlük. Geçerli bir çözünürlük seçmek için açılır listeyi kullanın.</string>
     <string name="error_download_fail">Yükleme başarısız</string>
     <string name="error_generic">İsteğiniz işlenirken bir sorun oluştu. Lütfen daha sonra tekrar deneyin.</string>
 
@@ -299,12 +352,16 @@
     <string name="notification_fail_sub_title">Uygulamayı açmak için buraya tıklayın.</string>
 
     <string name="model_local_custom_switch">Özel modeli yükle</string>
-    <string name="model_local_permission_title">Özel modeli yükleyebilmek için SDAI uygulamasının depolama izinlerini yönetmesine izin vermeniz gerekir; çünkü Android 11\'den itibaren kapsamlı olmayan depolama dosyalarına erişmek gerekir.</string>
+    <string name="model_local_permission_title">Özel modeli yükleyebilmek için PDAI uygulamasının depolama izinlerini yönetmesine izin vermeniz gerekir; çünkü Android 11\'den itibaren kapsamlı olmayan depolama dosyalarına erişmek gerekir.</string>
     <string name="model_local_permission_button">Kurulum izni</string>
 
     <string name="model_local_custom_title">Yerel özel modeli kullanmak için telefonunuzun depolama alanındaki yerel klasöre yerleştirin.</string>
     <string name="model_local_permission_header">İzinler</string>
     <string name="model_local_custom_sub_title">Son klasör yapısı şu şekilde olmalıdır::</string>
+    <string name="model_qnn_custom_sub_title">Gerekli QNN klasör yapısı:</string>
+    <string name="action_scan_models">Modelleri tara</string>
+    <string name="model_scan_empty">Belirtilen klasörde model bulunamadı.\n\nHer modelin gerekli dosyalarla kendi alt klasöründe olduğundan emin olun.</string>
+    <string name="model_scan_found">%1$d model bulundu:</string>
     <string name="model_local_path_header">Model yolu</string>
     <string name="model_local_path_title">Yerel model klasör yolu</string>
     <string name="model_local_path_button">Klasör seç</string>
@@ -343,8 +400,8 @@
     <string name="in_paint_area_only_masked">Sadece maskeli</string>
 
     <string name="donate_title_thanks">Destekleri için bu harika insanlara teşekkürler ❤</string>
-    <string name="donate_bs_title">SDAI, şu özelliklere sahip bir Android uygulamasıdır:</string>
-    <string name="donate_bs_sub_title">• Stable Diffusion AI ile görüntü oluşturma gücü sunar;\n• Üretim sağlayıcınızı seçme özgürlüğü verir;\n• AD, telemetri içermez ve sizi gözetlemez;\n• Açık kaynaklı bir yazılımdır;\n• Ücretsiz olarak kullanabilirsiniz.</string>
+    <string name="donate_bs_title">PDAI, şu özelliklere sahip bir Android uygulamasıdır:</string>
+    <string name="donate_bs_sub_title">• Pocket Diffusion ile görüntü oluşturma gücü sunar;\n• Üretim sağlayıcınızı seçme özgürlüğü verir;\n• AD, telemetri içermez ve sizi gözetlemez;\n• Açık kaynaklı bir yazılımdır;\n• Ücretsiz olarak kullanabilirsiniz.</string>
     <string name="donate_bs_ending">Bu yazılımı değerli bulursanız ve teşekkür etmek ve biraz destek göstermek isterseniz, aşağıdaki düğmeyi kullanabilirsiniz.</string>
 
     <string name="permission_storage">Depolamak</string>

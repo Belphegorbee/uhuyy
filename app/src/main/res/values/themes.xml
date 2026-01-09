@@ -8,10 +8,11 @@
         <item name="colorSecondaryVariant">@color/catppuccin_latte_mauve</item>
         <item name="colorOnSecondary">@color/catppuccin_latte_base</item>
         <item name="android:statusBarColor">@color/catppuccin_latte_mantle</item>
+        <item name="android:windowLightStatusBar">true</item>
     </style>
 
     <style name="Theme.AiSdCompose.Splash" parent="Theme.Catppuccin.Latte.SplashScreen">
-        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
         <item name="windowSplashScreenAnimationDuration">500</item>
         <item name="postSplashScreenTheme">@style/Theme.AiSdCompose</item>
     </style>
